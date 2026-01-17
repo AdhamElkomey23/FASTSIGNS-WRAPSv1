@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Palette, Truck, Zap } from "lucide-react";
+import { Palette, Truck, Zap, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const services = [
   {
@@ -28,7 +29,7 @@ export function Services() {
           <h3 className="text-4xl font-bold uppercase tracking-tight">Design Services</h3>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
           {services.map((service, index) => (
             <motion.div
               key={service.title}
@@ -48,6 +49,24 @@ export function Services() {
             </motion.div>
           ))}
         </div>
+
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="flex justify-center"
+        >
+          <Button 
+            asChild
+            size="lg" 
+            className="bg-primary text-black hover:bg-white hover:text-black font-bold text-lg px-12 h-16 rounded-none uppercase tracking-widest transition-all duration-300 group"
+            data-testid="button-services-cta"
+          >
+            <a href="#contact">
+              Start Your Design <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </a>
+          </Button>
+        </motion.div>
       </div>
     </section>
   );
