@@ -31,7 +31,7 @@ export function Hero() {
             <h1 className="text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter leading-[0.9] mb-2">
               WE DESIGN.
               <br />
-              <span className="text-stroke text-transparent hover:text-white transition-colors duration-500">
+              <span className="text-white">
                 YOU WRAP.
               </span>
             </h1>
