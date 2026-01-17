@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { CheckCircle2 } from "lucide-react";
+import blueprintImg from "@assets/generated_images/blueprint_design_of_a_supercar_wrap.png";
 
 const stats = [
   { label: "Design Ready", value: "24-48h" },
@@ -53,9 +54,14 @@ export function About() {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="aspect-square bg-card border border-white/5 relative overflow-hidden">
-               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent z-10" />
-               <div className="absolute inset-0 flex items-center justify-center">
+            <div className="aspect-square bg-card border border-white/5 relative overflow-hidden group">
+               <img 
+                 src={blueprintImg} 
+                 alt="Precision Blueprint Design" 
+                 className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-700"
+               />
+               <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent z-10 pointer-events-none" />
+               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                   <span className="text-[200px] font-black text-white/5 select-none font-mono">FSW</span>
                </div>
                {/* Decorative elements */}
