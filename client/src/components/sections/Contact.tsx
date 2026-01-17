@@ -91,7 +91,7 @@ export function Contact() {
 
               <Button 
                 size="lg" 
-                className="w-full h-14 bg-primary text-black hover:bg-white font-bold uppercase tracking-wider rounded-none"
+                className="w-full h-14 bg-primary text-black hover:bg-black hover:text-primary hover:border-primary border border-transparent font-bold uppercase tracking-wider rounded-none"
                 data-testid="button-submit"
               >
                 Send Inquiry <MessageSquare className="ml-2 w-4 h-4" />

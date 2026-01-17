@@ -59,7 +59,7 @@ export function Services() {
           <Button 
             asChild
             size="lg" 
-            className="bg-primary text-black hover:bg-white hover:text-black font-bold text-lg px-12 h-16 rounded-none uppercase tracking-widest transition-all duration-300 group"
+            className="bg-primary text-black hover:bg-black hover:text-primary hover:border-primary border border-transparent font-bold text-lg px-12 h-16 rounded-none uppercase tracking-widest transition-all duration-300 group"
             data-testid="button-services-cta"
           >
             <a href="#contact">

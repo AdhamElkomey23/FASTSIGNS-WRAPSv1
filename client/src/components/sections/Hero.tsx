@@ -55,7 +55,7 @@ export function Hero() {
           >
             <Button 
               size="lg" 
-              className="bg-primary text-black hover:bg-white hover:text-black font-bold text-lg px-8 h-14 rounded-none uppercase tracking-wider"
+              className="bg-primary text-black hover:bg-black hover:text-primary hover:border-primary border border-transparent font-bold text-lg px-8 h-14 rounded-none uppercase tracking-wider"
               data-testid="button-get-started"
             >
               Get Started <ArrowRight className="ml-2 w-5 h-5" />
